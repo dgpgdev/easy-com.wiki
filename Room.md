@@ -1,4 +1,4 @@
-## Room System
+## RoomManager
 Easy-Com is build with a simple room system. You can use the room manager or socket to interact with room.
 
 #### server.roomManager
@@ -19,8 +19,8 @@ return a room object identified by roomID
 server.roomManager.getRoom('myroom');
 ```
 
-#### room.getRooms()
+#### roomManager.rooms
 return an array who contains all room created on server.
 ```javascript
-server.roomManager.getRooms();
+server.roomManager.rooms;
 ```
