@@ -11,7 +11,7 @@ socket.uuid;
 call method to socket 
 ```javascript
 socket.invoke('sentFromServer', 'hello world');
-
+```
 
 #### socket.join(roomID)
 Add a socket to room. roomID is a string and the room identifier. If room doesn't exist the room manager create it.
