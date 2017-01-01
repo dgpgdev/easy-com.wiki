@@ -7,6 +7,12 @@ Get the uniq id for this socket.
 socket.uuid;
 ```
 
+#### socket.invoke(evt, ...args)
+call method to socket 
+```javascript
+socket.invoke('sentFromServer', 'hello world');
+
+
 #### socket.join(roomID)
 Add a socket to room. roomID is a string and the room identifier. If room doesn't exist the room manager create it.
 ```javascript
@@ -52,6 +58,13 @@ if you want to send message to client, you can call invoke method from socket ob
 ```javascript
 socket.to(socketID).invoke('myfunc', 'hello');
 ```
+
+#### socket.broadcast(evt, ...args)
+socket send data to all connected socket.
+```javascript
+socket.broadcast('myBroadCastMsg', 'hello world');
+```
+
 
 
 ## Simple Chat Server Example
