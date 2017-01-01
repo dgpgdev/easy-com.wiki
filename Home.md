@@ -1,5 +1,7 @@
-All documentation about socket object
+### Socket
+All documentation about socket object  
 [Socket Details](https://github.com/dgpgdev/easy-com/wiki/Socket)
 
-All documention about Room Manager and Room Object
+### Room
+All documention about Room Manager and Room Object  
 [Room Details](https://github.com/dgpgdev/easy-com/wiki/Room)
