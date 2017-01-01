@@ -88,7 +88,7 @@ server.on("sendToRoom", (socket, roomID, data) => {
     socket.room(roomID).invoke('onRoomData', data);
 })
 
-//send private message to room
+//send private message to socket identified by socketID
 server.on("pivateMessage", (socket, socketID, data) => {
     socket.to(socketID).invoke('onPrivateData', data);
 })
