@@ -1,9 +1,5 @@
 ## MiddleWare
-Only available in develop branch. 
-This system is not completly release. System can't cancel request.
-
-How to use :  
-
+Middleware intercept all 'message' sent by client. Don't abuse it to keep better performance.
 
 #### server.use  
 use method get a function with four parameters  
@@ -13,10 +9,13 @@ use method get a function with four parameters
 * next : method to iterate next middleware
 
 ```javascript
-server.use((evt, socket, data, next)=>{
-if(evt === 'join'){
-console.log('ok client attempt to join room');
+const logMethod = (evt, socket, data, next)=>{
+  console.log('--------Client Method Log--------')
+  console.log('Evt called => %s', evt)
+  console.log('Client ID  => %s', socket.uuid)
+  console.log('Data List  => %s', data)
+  next()
 }
-next();
-});
+
+server.use(logMethod);
 ```
