@@ -74,7 +74,7 @@ const server = new easycom({host:'localhost', port:8080});
 
 server.on('status', (info)=> console.log(info.message));
 
-server.on('connection', (socket)=> {
+server.on('connect', (socket)=> {
   console.log('socket #%s connected', socket.uuid)
 });
 
